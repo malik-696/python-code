@@ -1,0 +1,351 @@
+keyword,type
+winner,Spam
+free,Spam
+cash,Spam
+urgent,Spam
+click here,Spam
+prize,Spam
+offer,Spam
+account,Spam
+verify,Spam
+lottery,Spam
+congratulations,Spam
+limited time,Spam
+claim now,Spam
+password,Spam
+security alert,Spam
+bonus,Spam
+reward,Spam
+instant,Spam
+guaranteed,Spam
+risk free,Spam
+exclusive,Spam
+promotion,Spam
+win big,Spam
+money,Spam
+credit,Spam
+loan approved,Spam
+act now,Spam
+deal,Spam
+cheap,Spam
+discount,Spam
+sale,Spam
+save big,Spam
+free trial,Spam
+no cost,Spam
+special offer,Spam
+urgent response,Spam
+verify now,Spam
+account suspended,Spam
+bank alert,Spam
+payment failed,Spam
+refund,Spam
+wire transfer,Spam
+bitcoin,Spam
+crypto,Spam
+investment,Spam
+double your money,Spam
+earn daily,Spam
+work from home,Spam
+income,Spam
+fast cash,Spam
+easy money,Spam
+winner selected,Spam
+jackpot,Spam
+sweepstakes,Spam
+you won,Spam
+click link,Spam
+login now,Spam
+verify identity,Spam
+unlock account,Spam
+limited deal,Spam
+exclusive deal,Spam
+act fast,Spam
+urgent notice,Spam
+security warning,Spam
+account blocked,Spam
+confirm details,Spam
+reset password,Spam
+free access,Spam
+gift card,Spam
+voucher,Spam
+cash reward,Spam
+claim reward,Spam
+special bonus,Spam
+instant access,Spam
+final notice,Spam
+last chance,Spam
+important update,Spam
+attention required,Spam
+winner announcement,Spam
+selected winner,Spam
+bank notice,Spam
+financial alert,Spam
+money transfer,Spam
+wire payment,Spam
+payment confirmation,Spam
+transaction alert,Spam
+billing issue,Spam
+invoice overdue,Spam
+urgent payment,Spam
+credit alert,Spam
+loan offer,Spam
+approved loan,Spam
+zero interest,Spam
+low interest,Spam
+debt relief,Spam
+credit score,Spam
+cashback,Spam
+refund approved,Spam
+tax refund,Spam
+government grant,Spam
+claim funds,Spam
+unclaimed money,Spam
+prize money,Spam
+exclusive invitation,Spam
+vip access,Spam
+private offer,Spam
+confidential,Spam
+secret deal,Spam
+hidden offer,Spam
+limited slots,Spam
+hurry up,Spam
+act immediately,Spam
+response needed,Spam
+verify email,Spam
+email suspension,Spam
+account verification,Spam
+login attempt,Spam
+unauthorized access,Spam
+security breach,Spam
+data compromised,Spam
+click to secure,Spam
+secure now,Spam
+protect account,Spam
+malware alert,Spam
+virus detected,Spam
+download now,Spam
+install now,Spam
+free download,Spam
+crack version,Spam
+pirated,Spam
+unlock premium,Spam
+premium access,Spam
+subscription expired,Spam
+renew now,Spam
+billing expired,Spam
+payment required,Spam
+pay now,Spam
+limited discount,Spam
+flash sale,Spam
+today only,Spam
+exclusive today,Spam
+one time offer,Spam
+don’t miss,Spam
+urgent deal,Spam
+special today,Spam
+click fast,Spam
+instant prize,Spam
+fast approval,Spam
+guaranteed approval,Spam
+no credit check,Spam
+pre approved,Spam
+winner confirmed,Spam
+final winner,Spam
+selected customer,Spam
+lucky customer,Spam
+reward points,Spam
+redeem now,Spam
+bonus points,Spam
+special reward,Spam
+free bonus,Spam
+money back,Spam
+cash offer,Spam
+high returns,Spam
+investment plan,Spam
+trading offer,Spam
+forex,Spam
+binary option,Spam
+crypto mining,Spam
+staking reward,Spam
+daily profit,Spam
+guaranteed profit,Spam
+passive income,Spam
+earn online,Spam
+easy earning,Spam
+online job,Spam
+home job,Spam
+part time income,Spam
+quick money,Spam
+
+meeting,Safe
+hello,Safe
+attached,Safe
+schedule,Safe
+invoice,Safe
+project,Safe
+thanks,Safe
+team,Safe
+regards,Safe
+update,Safe
+report,Safe
+discussion,Safe
+deadline,Safe
+proposal,Safe
+confirmation,Safe
+appointment,Safe
+agenda,Safe
+minutes,Safe
+review,Safe
+feedback,Safe
+document,Safe
+file,Safe
+presentation,Safe
+slides,Safe
+task,Safe
+assignment,Safe
+submission,Safe
+approval,Safe
+revision,Safe
+notes,Safe
+summary,Safe
+planning,Safe
+strategy,Safe
+analysis,Safe
+design,Safe
+development,Safe
+testing,Safe
+deployment,Safe
+maintenance,Safe
+support,Safe
+issue,Safe
+bug,Safe
+fix,Safe
+solution,Safe
+request,Safe
+response,Safe
+communication,Safe
+coordination,Safe
+collaboration,Safe
+teamwork,Safe
+meeting room,Safe
+conference,Safe
+call,Safe
+video call,Safe
+zoom,Safe
+google meet,Safe
+teams meeting,Safe
+calendar,Safe
+schedule update,Safe
+reschedule,Safe
+availability,Safe
+working hours,Safe
+office hours,Safe
+attendance,Safe
+leave request,Safe
+holiday,Safe
+policy,Safe
+procedure,Safe
+guidelines,Safe
+instructions,Safe
+manual,Safe
+documentation,Safe
+record,Safe
+log,Safe
+entry,Safe
+database,Safe
+server,Safe
+system,Safe
+application,Safe
+software,Safe
+hardware,Safe
+network,Safe
+security,Safe
+backup,Safe
+restore,Safe
+configuration,Safe
+settings,Safe
+profile,Safe
+account details,Safe
+user information,Safe
+contact,Safe
+address,Safe
+phone,Safe
+email,Safe
+signature,Safe
+footer,Safe
+header,Safe
+format,Safe
+template,Safe
+layout,Safe
+design review,Safe
+code review,Safe
+commit,Safe
+repository,Safe
+github,Safe
+gitlab,Safe
+branch,Safe
+merge,Safe
+pull request,Safe
+version,Safe
+release,Safe
+build,Safe
+compile,Safe
+run,Safe
+execute,Safe
+debug,Safe
+test case,Safe
+unit test,Safe
+integration test,Safe
+result,Safe
+output,Safe
+input,Safe
+data,Safe
+dataset,Safe
+csv file,Safe
+excel,Safe
+spreadsheet,Safe
+analysis report,Safe
+statistics,Safe
+chart,Safe
+graph,Safe
+visualization,Safe
+dashboard,Safe
+monitoring,Safe
+performance,Safe
+optimization,Safe
+improvement,Safe
+enhancement,Safe
+feature,Safe
+requirement,Safe
+specification,Safe
+use case,Safe
+user story,Safe
+acceptance criteria,Safe
+milestone,Safe
+timeline,Safe
+roadmap,Safe
+progress,Safe
+status,Safe
+completed,Safe
+pending,Safe
+in progress,Safe
+on hold,Safe
+priority,Safe
+important,Safe
+note,Safe
+reminder,Safe
+follow up,Safe
+next steps,Safe
+action item,Safe
+task list,Safe
+to do,Safe
+checklist,Safe
+review meeting,Safe
+weekly update,Safe
+monthly report,Safe
+annual summary,Safe
+thank you,Safe
+best regards,Safe
+kind regards,Safe
+sincerely,Safe

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dark Spam AI</title>
+
+    <style>
+      body {
+        background-color: #000000;
+        color: #ffffff;
+        font-family: "Inter", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+
+      .app-card {
+        background: #111111;
+        border: 1px solid #333;
+        padding: 40px;
+        border-radius: 24px;
+        width: 480px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      }
+
+      h2 {
+        color: #f1c40f;
+        text-align: center;
+        margin-top: 0;
+      }
+
+      .guide {
+        font-size: 13px;
+        color: #888;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #222;
+        padding-bottom: 10px;
+      }
+
+      textarea {
+        width: 100%;
+        height: 140px;
+        background: #1a1a1a;
+        border: 1px solid #444;
+        color: white;
+        padding: 15px;
+        border-radius: 12px;
+        font-size: 15px;
+        box-sizing: border-box;
+        outline: none;
+      }
+
+      textarea:focus {
+        border-color: #f1c40f;
+      }
+
+      button {
+        width: 100%;
+        background: #f1c40f;
+        color: #000;
+        border: none;
+        padding: 16px;
+        border-radius: 12px;
+        font-weight: 900;
+        cursor: pointer;
+        margin-top: 20px;
+        font-size: 16px;
+      }
+
+      .stats-area {
+        margin-top: 30px;
+      }
+
+      .bar-label {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        margin-bottom: 5px;
+      }
+
+      .track {
+        background: #222;
+        border-radius: 10px;
+        height: 12px;
+        width: 100%;
+        margin-bottom: 20px;
+        overflow: hidden;
+      }
+
+      .fill-spam {
+        background: #ff4757;
+        height: 100%;
+        transition: width 0.8s ease;
+      }
+
+      .fill-safe {
+        background: #2ed573;
+        height: 100%;
+        transition: width 0.8s ease;
+      }
+
+      .final-badge {
+        text-align: center;
+        padding: 10px;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .is-spam {
+        border: 2px solid #ff4757;
+        color: #ff4757;
+      }
+
+      .is-safe {
+        border: 2px solid #2ed573;
+        color: #2ed573;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="app-card">
+      <h2>SHIELD AI SPAM FILTER</h2>
+
+      <div class="guide">
+        <b>How to use:</b> Paste your email content below. Press <b>Enter</b> to
+        scan • <b>Shift + Enter</b> for new line.
+      </div>
+
+      <!-- ✅ FORM -->
+      <form method="POST" id="scanForm">
+        <textarea
+          name="message"
+          id="messageBox"
+          placeholder="Awaiting input..."
+          required
+        ></textarea>
+
+        <button type="submit">SCAN SYSTEM</button>
+      </form>
+
+      {% if message_status %}
+      <div class="result">
+        <strong>{{ message_status }}</strong>
+      </div>
+      {% endif %} {% if prediction %}
+      <div class="stats-area">
+        <div class="bar-label">
+          <span>Spam Score</span>
+          <span>{{ spam_pct }}%</span>
+        </div>
+
+        <div class="track">
+          <div class="fill-spam" style="width: {{ spam_pct }}%;"></div>
+        </div>
+
+        <div class="bar-label">
+          <span>Safe Score</span>
+          <span>{{ safe_pct }}%</span>
+        </div>
+
+        <div class="track">
+          <div class="fill-safe" style="width: {{ safe_pct }}%;"></div>
+        </div>
+
+        <div
+          class="final-badge {% if prediction == 'Spam' %}is-spam{% else %}is-safe{% endif %}"
+        >
+          {% if prediction == "Spam" %} 🚩 SYSTEM THREAT DETECTED {% else %} 🌿
+          SYSTEM SECURE {% endif %}
+        </div>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- ✅ ENTER KEY FUNCTIONALITY -->
+    <script>
+      const textarea = document.getElementById("messageBox");
+      const form = document.getElementById("scanForm");
+
+      textarea.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" && !event.shiftKey) {
+          event.preventDefault(); // stop new line
+          form.submit(); // submit form
+        }
+      });
+    </script>
+  </body>
+</html>
